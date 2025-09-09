@@ -4,4 +4,16 @@
     <string name="respuesta1">placeholder 1</string>
     <string name="respuesta2">placeholder 2</string>
     <string name="respuesta3">placeholder 3</string>
+
+    <string-array name="cantidad_jugadores_array">
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+
+
 </resources>

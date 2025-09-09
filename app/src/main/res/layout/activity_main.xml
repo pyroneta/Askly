@@ -3,6 +3,32 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="93dp"
+        android:background="#467599"
+        android:paddingHorizontal="15dp">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:fontFamily="@font/baloo"
+        android:text="Askly"
+        android:textColor="#FFFFFF"
+        android:textSize="65sp"
+        android:textStyle="bold" />
+        <View
+            android:id="@+id/circuloRojo"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/circle_red" />
+    </RelativeLayout>
     <Space
         android:layout_width="match_parent"
         android:layout_height="30dp" />
@@ -12,29 +38,36 @@
         android:layout_height="wrap_content"
         android:textColor="@color/black"
         android:textAlignment="center"
+        android:fontFamily="@font/baloo"
+        android:textSize="20dp"
+
         android:text="@string/pregunta"
         android:textStyle="bold"
-        android:fontFamily="@font/baloottf"
+
         />
     <Space
         android:layout_width="match_parent"
-        android:layout_height="100dp" />
+        android:layout_height="50dp" />
 
     <TextView
         android:id="@+id/ownerAndTarget"
-        android:layout_width="match_parent"
+        android:layout_width="390dp"
         android:layout_height="wrap_content"
-        android:text="Default; adivina donde TARGET colocaria su pin" />
-
+        android:fontFamily="@font/baloo"
+        android:textSize="17dp"
+        android:layout_marginStart="16dp" />
     <TextView
         android:id="@+id/respuesta1"
+        android:fontFamily="@font/baloo"
+        android:textSize="17dp"
+
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:textColor="@color/black"
+
         android:textAlignment="center"
         android:text="@string/respuesta1"
         android:textStyle="bold"
-        android:fontFamily="@font/baloottf"
         />
 
     <com.example.askly_prototype.TriangleView
@@ -48,12 +81,16 @@
         android:layout_height="wrap_content">
         <TextView
             android:id="@+id/respuesta2"
+            android:textSize="17dp"
+            android:layout_marginLeft="15dp"
+
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="left"
             android:text="@string/respuesta2"
             android:textStyle="bold"
-            android:fontFamily="@font/baloottf"
+            android:fontFamily="@font/baloo"
+
             android:layout_weight="1"
             android:textColor="@color/black" />
 
@@ -63,34 +100,19 @@
             android:layout_height="wrap_content"
             android:layout_gravity="end"
             android:textAlignment="textEnd"
+            android:textSize="17dp"
+
             android:layout_marginRight="15dp"
             android:layout_weight="1"
             android:text="@string/respuesta3"
             android:textStyle="bold"
-            android:fontFamily="@font/baloottf"
+            android:fontFamily="@font/baloo"
+
             android:textColor="@color/black" />
 
 
     </TableRow>
-    <TableRow
-        android:layout_width="fill_parent"
-        android:layout_height="wrap_content">
 
-        <Button
-            android:id="@+id/dbgChangeOwner"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Debug - Alterar Owner" />
-    <Button
-        android:id="@+id/dbgChangeTarget"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Debug - Alterar Objetivo" />
-    </TableRow>
 
-    <TextView
-        android:id="@+id/scores"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Puntajes: \nFernando: \nNico: \nAri:" />
+
 </LinearLayout>

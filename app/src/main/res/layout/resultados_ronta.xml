@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <!-- Título centrado en la parte superior -->
+    <TextView
+        android:id="@+id/tvResultados"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resultados"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/baloo"
+        android:textColor="#333333"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- Aquí podrías añadir más contenido de resultados abajo del título -->
+
+    <!-- Botón centrado y pegado al fondo -->
+    <Button
+        android:id="@+id/btnVolverMenu"
+        android:layout_width="295dp"
+        android:layout_height="82dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/create_match_button"
+
+        android:elevation="4dp"
+        android:fontFamily="@font/baloo"
+        android:padding="12dp"
+        android:text="Volver al menú"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp" />
+
+</RelativeLayout>

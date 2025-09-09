@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pantallaInicio"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="0dp">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="93dp"
+        android:background="#467599"
+        android:paddingHorizontal="15dp">
+
+        <!-- Botón Menú -->
+
+        <!-- Título Askly -->
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/baloo"
+            android:text="Askly"
+            android:textColor="#FFFFFF"
+            android:textSize="65sp"
+            android:textStyle="bold" />
+
+        <!-- Círculo Rojo -->
+        <View
+            android:id="@+id/circuloRojo"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/circle_red" />
+    </RelativeLayout>
+
+    <!-- Botón Flotante de Grupo -->
+
+    <!-- Botones de Acción -->
+
+
+
+    <LinearLayout
+        android:id="@+id/botonesAccion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="40dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="2"
+        android:paddingHorizontal="8dp">
+
+        <!-- Aquí subes el tamaño -->
+        />
+
+        <Button
+            android:id="@+id/btnCrearPregunta"
+            android:layout_width="0dp"
+            android:layout_height="73dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/create_question_button"
+            android:fontFamily="@font/baloo"
+            android:text="CREAR PREGUNTA"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:lineSpacingExtra="-17dp"
+            />
+
+        <Button
+            android:id="@+id/btnCrearPartida"
+            android:layout_width="0dp"
+            android:layout_height="73dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/create_match_button"
+            android:text="CREAR PARTIDA"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/baloo"
+            android:textSize="28sp"
+            android:lineSpacingExtra="-17dp"
+            />
+
+    </LinearLayout>
+</RelativeLayout>
